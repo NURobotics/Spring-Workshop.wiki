@@ -45,4 +45,4 @@ This code is inside `void setup()` , where the code runs only once when the boar
 Finally, `void loop()` runs over and over again. The `digitalWrite` tells the pin to switch on and then off with the delays in there to make sure there's time between the two states.
 
 Once you've finished, plug in the nano and press the upload button on the top.
-![](http://i.imgur.com/zn6CaGa.png)
+![](http://i.imgur.com/X8PCOSp.jpg)
