@@ -10,12 +10,12 @@ Here is a picture of the completed breadboard.
 The code for one motor on the h-bridge is located below.
 
 
-    int en1 = 17;
-    int dir1 = 10;
+    int en1 = 11;
+    int ph1 = 2;
 
     void setup() {
       pinMode(en1, OUTPUT);
-      pinMode(dir1, OUTPUT);
+      pinMode(ph1, OUTPUT);
     }
 
     void loop() {
@@ -25,10 +25,10 @@ The code for one motor on the h-bridge is located below.
     void move_motor1(int spd) {
       if (spd >= 0) {
         analogWrite(en1, spd);
-        digitalWrite(dir1, HIGH);
+        digitalWrite(ph1, HIGH);
       } else if (spd < 0) {
         analogWrite(en1, -spd);
-        digitalWrite(dir1, LOW);
+        digitalWrite(ph1, LOW);
       }
     }
 
