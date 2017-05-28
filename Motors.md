@@ -1,6 +1,6 @@
 Next, place the chip on the middle of the breadboard and connect it to the nano according to the following figure. Ensure that mode is pulled to 5 volts for the program below to work.
 
-![](http://i.imgur.com/k6Bv1xZ.jpg)
+![](http://i.imgur.com/q08pTVj.png)
 
 
 Here is a picture of the completed breadboard.
