@@ -3,6 +3,10 @@ Next, place the chip on the middle of the breadboard and connect it to the nano 
 ![](http://i.imgur.com/k6Bv1xZ.jpg)
 
 
+Here is a picture of the completed breadboard.
+
+![](http://i.imgur.com/MbvrNLE.jpg)
+
 The code for one motor on the h-bridge is located below.
 
 
