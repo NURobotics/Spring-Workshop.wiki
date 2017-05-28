@@ -4,6 +4,6 @@ Follow the following links to view instructions!
 
 # 1: [Breadboarding](https://github.com/NURobotics/Fall-2016-Workshop/wiki/Breadboarding)
 
-# 2: [Teensyduino Setup](https://github.com/NURobotics/Fall-2016-Workshop/wiki/Teensyduino)
+# 2: [Arduino Nano Setup](https://github.com/NURobotics/Fall-2016-Workshop/wiki/Teensyduino)
 
 # 3: [Motors](https://github.com/NURobotics/Fall-2016-Workshop/wiki/H-bridge-Code)
